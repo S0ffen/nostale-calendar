@@ -1,5 +1,5 @@
 {
-	"categoryOrder": ["All", "NosVersary", "NosMall", "Discount", "Event"],
+	"categoryOrder": ["All", "NosVersary", "Happy Hour", "NosMall", "Discount", "Event"],
 	"mainCategories": [
 		{
 			"name": "NosVersary",

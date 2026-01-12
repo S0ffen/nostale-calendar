@@ -305,6 +305,11 @@ tbody tr:hover {
   color: #875021;
 }
 
+.tag-happy-hour {
+  background: #ffd9a8;
+  color: #7a4a1a;
+}
+
 .tag-discount {
   background: #e2f6d8;
   color: #2f6b2f;

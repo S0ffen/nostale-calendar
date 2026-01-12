@@ -146,6 +146,11 @@ function categorizeEvent(titleText, bodyText) {
   const tokens = tokenize(combinedText);
   const joined = tokens.join(" ");
   const isPatchNotes = titleJoined.includes("patch notes");
+  const hasHappyHourTitle = titleJoined.includes("happy hour");
+
+  if (hasHappyHourTitle) {
+    return { mainCategory: "Happy Hour", eventTypes: [] };
+  }
 
   const titleMatch = scoreRules(titleTokens, titleJoined, MAIN_CATEGORY_RULES);
   const bodyMatch = scoreRules(tokens, joined, MAIN_CATEGORY_RULES);
