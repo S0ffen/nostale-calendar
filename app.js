@@ -174,7 +174,8 @@ function categorizeEvent(titleText, bodyText) {
     if (type === "EXP Boost") {
       return (
         !uniqueEventTypes.includes("Fairy EXP") &&
-        !uniqueEventTypes.includes("Job Boost")
+        !uniqueEventTypes.includes("Job Boost") &&
+        !uniqueEventTypes.includes("Land of Life")
       );
     }
     if (type === "Upgrade Equipment") {

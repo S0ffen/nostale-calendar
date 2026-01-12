@@ -390,6 +390,11 @@ tbody tr:hover {
   color: #7a4a1a;
 }
 
+.tag-land-of-life {
+  background: #dff3ff;
+  color: #2b5f7a;
+}
+
 .tag-drop-rate {
   background: #ffe0d6;
   color: #8a3f2c;
