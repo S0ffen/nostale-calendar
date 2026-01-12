@@ -172,7 +172,10 @@ function categorizeEvent(titleText, bodyText) {
       return false;
     }
     if (type === "EXP Boost") {
-      return !uniqueEventTypes.includes("Fairy EXP");
+      return (
+        !uniqueEventTypes.includes("Fairy EXP") &&
+        !uniqueEventTypes.includes("Job Boost")
+      );
     }
     if (type === "Upgrade Equipment") {
       const hasSpecializedUpgrade =

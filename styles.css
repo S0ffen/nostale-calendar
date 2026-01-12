@@ -385,6 +385,11 @@ tbody tr:hover {
   color: #2c5a88;
 }
 
+.tag-job-boost {
+  background: #ffe2b8;
+  color: #7a4a1a;
+}
+
 .tag-drop-rate {
   background: #ffe0d6;
   color: #8a3f2c;

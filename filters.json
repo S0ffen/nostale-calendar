@@ -43,7 +43,6 @@
 			"keywords": [
 				"partner skill event",
 				"partner skill",
-				"specialist partner",
 				"partner skills"
 			]
 		},
@@ -120,13 +119,14 @@
 				"specialist upgrade",
 				"sp upgrade",
 				"specialist enhancement",
-				"specialist card",
-				"specialist cards"
+				"specialist card upgrade",
+				"specialist card enhancement",
+				"upgrade specialist card"
 			]
 		},
 		{
 			"name": "Perfection Upgrade",
-			"keywords": ["perfection upgrade", "perfection enhancement"]
+			"keywords": ["perfection upgrade", "perfection enhancement", "perfection event"]
 		},
 		{
 			"name": "Partner Skill Upgrade",
@@ -153,6 +153,23 @@
 			"keywords": ["bet event", "betting event", "betting"]
 		},
 		{
+			"name": "Job Boost",
+			"keywords": [
+				"job boost",
+				"job exp",
+				"job specialisations",
+				"job specializations",
+				"angler exp",
+				"fisherman exp",
+				"cooking exp",
+				"cook exp",
+				"pet trainer exp",
+				"more exp for fishing",
+				"more exp for cooking",
+				"more exp for pet trainers"
+			]
+		},
+		{
 			"name": "EXP Boost",
 			"keywords": [
 				"double exp",
@@ -161,15 +178,6 @@
 				"exp x2",
 				"2x exp",
 				"bonus exp",
-				"double/100% cook and fisherman exp",
-				"cooking exp",
-				"fisherman exp",
-				"angler exp",
-				"angler",
-				"cook exp",
-				"cooking",
-				"pet trainer exp",
-				"pet trainer",
 				"family exp",
 				"double family exp",
 				"double family exp event",
