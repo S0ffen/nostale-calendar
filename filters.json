@@ -47,7 +47,14 @@
   "eventTypes": [
     {
       "name": "Partner Skill Event",
-      "keywords": ["partner skill event", "partner skill", "partner skills"]
+      "keywords": [
+        "partner skill event",
+        "partner skill",
+        "partner skills",
+        "upgrade skill for partners",
+        "partner skill upgrade",
+        "partner skill enhancement"
+      ]
     },
     {
       "name": "Partner Fusion",
@@ -136,14 +143,6 @@
       ]
     },
     {
-      "name": "Partner Skill Upgrade",
-      "keywords": [
-        "upgrade skill for partners",
-        "partner skill upgrade",
-        "partner skill enhancement"
-      ]
-    },
-    {
       "name": "Instant Combat",
       "keywords": [
         "instant combat",
@@ -154,10 +153,6 @@
         "double instant combat",
         "double instant combats"
       ]
-    },
-    {
-      "name": "Bet Event",
-      "keywords": ["bet event", "betting event", "betting"]
     },
     {
       "name": "Job Boost",
@@ -183,8 +178,7 @@
         "land of living",
         "land of life exp",
         "more land of life exp",
-        "time you can spend in the land of life",
-        "asgobas"
+        "time you can spend in the land of life"
       ]
     },
     {
@@ -221,21 +215,8 @@
       "keywords": ["auction", "auctions", "amazing auctions"]
     },
     {
-      "name": "Raid Box",
-      "keywords": [
-        "raid box",
-        "raid boxes",
-        "double raid box",
-        "double raid boxes"
-      ]
-    },
-    {
       "name": "Sealed Vessels",
       "keywords": ["sealed vessels", "sealed vessel event"]
-    },
-    {
-      "name": "Time-Space",
-      "keywords": ["time space", "time-space", "ts+event"]
     },
     {
       "name": "Raid",

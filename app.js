@@ -147,6 +147,7 @@ function categorizeEvent(titleText, bodyText) {
   const joined = tokens.join(" ");
   const isPatchNotes = titleJoined.includes("patch notes");
   const hasHappyHourTitle = titleJoined.includes("happy hour");
+  const hasAuctionTitle = titleJoined.includes("auction");
 
   if (hasHappyHourTitle) {
     return { mainCategory: "Happy Hour", eventTypes: [] };
@@ -165,6 +166,9 @@ function categorizeEvent(titleText, bodyText) {
   }
 
   const eventTypes = isPatchNotes ? [] : matchRules(tokens, joined, EVENT_TYPE_RULES);
+  if (hasAuctionTitle && !eventTypes.includes("Auctions")) {
+    eventTypes.push("Auctions");
+  }
   const uniqueEventTypes = eventTypes.length ? eventTypes : [];
 
   const filteredEventTypes = uniqueEventTypes.filter((type) => {
@@ -210,7 +214,7 @@ function categorizeEvent(titleText, bodyText) {
   });
 
   if (mainCategory !== "Event" && mainCategory !== "NosVersary") {
-    return { mainCategory, eventTypes: [] };
+    return { mainCategory, eventTypes: hasAuctionTitle ? filteredEventTypes : [] };
   }
 
   return { mainCategory, eventTypes: filteredEventTypes };
